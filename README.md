@@ -142,11 +142,10 @@ Age: 29
 ## 🔗 **Project Links**
 
 * **GitHub Repository:**
-  *(replace with your repo link)*
-  [https://github.com/abhiram-t76/diabetes-prediction-ML-project](https://github.com/abhiram-t76/diabetes-prediction-ML-project)
+  https://github.com/abhiram-t76/diabetes-prediction-ML-project
 
 * **LinkedIn Project Post:**
-  *(you must upload and share URL here)*
+  https://www.linkedin.com/in/abhiram-t-b3b22a339/overlay/Project/1657980092/treasury/?profileId=ACoAAFTt098BcdbU8PnB0pRvsWDyC3CmyXmWfxw
 
 ---
 
